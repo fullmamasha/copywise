@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: en-onboarding-no-hype
-expected_outcome: |
-  English first-run copy for a task tracker that replaces the marketing draft with the real mechanism, drops hype words, emoji, and exclamation marks, and gives the button a label that names creating a project.

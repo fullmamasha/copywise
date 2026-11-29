@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: es-tu-neutral-welcome
-expected_outcome: |
-  Spanish (Spain) strings for a running app that keep tú throughout, never guess the reader's or a friend's gender, use opening ¡ and ¿, and say «móvil» for the phone.

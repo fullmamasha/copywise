@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: pt-pt-locale-from-brazil
+expected_outcome: |
+  pt-PT strings with the same keys and variables that replace Brazilian vocabulary and «você», avoid a gendered welcome, keep sentence case, and do not blame the reader for a failed upload.
+context:
+  scaffold_script: place-files.sh

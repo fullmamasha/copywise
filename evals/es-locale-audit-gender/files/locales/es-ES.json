@@ -1,0 +1,11 @@
+{
+  "welcome.title": "¡Bienvenido a Zancada!",
+  "run.ready": "¿Estás listo para tu primera carrera?",
+  "run.gps_hint": "Mantén el celular en tu bolsillo para que el GPS funcione.",
+  "challenge.joined": "{name} se unió a tu reto. ¡Tu amigo te está esperando!",
+  "history.title": "Carreras Recientes",
+  "run.delete_confirm": "Quieres borrar esta carrera?",
+  "run.deleted": "La carrera fue eliminada exitosamente.",
+  "account.signed_in": "Estás conectado como {email}.",
+  "challenges.active": "Usted tiene {count, plural, one {# reto activo} other {# retos activos}}"
+}
