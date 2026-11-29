@@ -27,11 +27,12 @@ The Russian-language casebook draws on public interfaces, product pages, and fir
 
 ## Language defaults
 
-The Ukrainian and European language references take their defaults for address, command form, punctuation, and number formats from Microsoft's per-language localization style guides, and their plural categories from CLDR. Product voice and an existing glossary override these defaults.
+The English reference follows the Microsoft and Google style guides. The Ukrainian and European language references take their defaults for address, command form, punctuation, and number formats from Microsoft's per-language localization style guides, and their plural categories from CLDR. Product voice and an existing glossary override these defaults.
 
 | Topic | Source |
 | --- | --- |
 | Address, commands, punctuation, and numbers per language | [Microsoft localization style guides](https://learn.microsoft.com/en-us/globalization/reference/microsoft-style-guides) |
+| English capitalization, contractions, serial comma, singular they, and words such as “please” and “simply” | [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/) · [Google developer documentation style guide](https://developers.google.com/style) |
 | Plural categories for every locale | [CLDR language plural rules](https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html) |
 | German gender-inclusive characters outside the official orthography | [Rat für deutsche Rechtschreibung, December 2023](https://www.rechtschreibrat.com/DOX/rfdr_PM_2023-12-15_Geschlechtergerechte_Schreibung.pdf) |
 | French spacing before punctuation in Quebec | [Office québécois de la langue française](https://vitrinelinguistique.oqlf.gouv.qc.ca/22039/la-typographie/espacement/espacement-avant-et-apres-les-signes-de-ponctuation-et-les-symboles) |

@@ -32,6 +32,10 @@ Agents write interface text the way they write everything else: “Get started�
 
 ## See the difference
 
+Each row pairs a line agents often write with what Copywise writes for the same screen.
+
+### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png" width="22" height="22" alt=""> English
+
 | What agents usually write | What Copywise writes | Because |
 | --- | --- | --- |
 | 🚀 Unlock the full potential of your workflow | Assign tasks and see what’s overdue | The screen is a task board with owners and due dates |
@@ -39,8 +43,40 @@ Agents write interface text the way they write everything else: “Get started�
 | Oops! Something went wrong. Please try again later. | We couldn’t load your orders. **Reload** | The list request failed and reloading is safe |
 | Are you sure you want to proceed? **Yes** / **No** | Delete “Spring catalog”? Its public link will stop working. **Keep catalog** / **Delete catalog** | Deleting breaks a shared link and cannot be undone |
 | Fast. Simple. Secure. | Turn tracked hours into an invoice | The app builds invoices from time entries |
+
+### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png" width="22" height="22" alt=""> Русский
+
+| What agents usually write | What Copywise writes | Because |
+| --- | --- | --- |
 | Откройте для себя мир вкусных возможностей! | Выберите ужины, и мы соберём список покупок | The app builds the list from the chosen recipes |
-| Ваш запит був успішно відправлений! | Заявку надіслано | The Ukrainian «-но» form is shorter and drops a Russian calque |
+| Саша пригласил вас в проект | Саша приглашает вас в проект | Sasha can be anyone, and the present tense doesn’t guess the gender |
+| 5 рецепта | 5 рецептов | Russian needs one, few, and many forms. A catalog copied from English has two |
+| Произошла ошибка. Повторите попытку позже | Не удалось загрузить заказы. **Обновить** | Names what failed and offers a safe retry |
+
+### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1e6.png" width="22" height="22" alt=""> Українська
+
+| What agents usually write | What Copywise writes | Because |
+| --- | --- | --- |
+| Ваш запит був успішно відправлений! | Заявку надіслано | The «-но» form is shorter and drops a Russian calque |
+| Вітаємо, Олександр! | Вітаємо, Олександре! | Direct address takes the vocative case |
+| Невірний пароль | Неправильний пароль | «Невірний» is a Russian calque. In Ukrainian «вірний» means loyal |
+| Сталася помилка | Не вдалося зберегти рецепт | Names what failed instead of announcing an error |
+
+### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1e9-1f1ea.png" width="22" height="22" alt=""> Deutsch
+
+| What agents usually write | What Copywise writes | Because |
+| --- | --- | --- |
+| Kaufen | Zahlungspflichtig bestellen | German law requires the order button to state the payment obligation |
+| Ein Fehler ist aufgetreten. | Die Zahlung konnte nicht bestätigt werden. | A timeout doesn’t prove the payment failed |
+
+### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1eb-1f1f7.png" width="22" height="22" alt=""> Français
+
+| What agents usually write | What Copywise writes | Because |
+| --- | --- | --- |
+| Bienvenu(e) sur votre espace! | Bienvenue sur votre espace ! | «Bienvenue» fits any reader, and French puts a narrow non-breaking space before «!» |
+| L’application supporte le mode sombre | L’application prend en charge le mode sombre | «Supporter» in this sense is an English calque |
+
+Polish, Spanish, Italian, Portuguese, Czech, Dutch, and Swedish follow the same approach. See [European languages](skills/copywise/references/european-languages.md).
 
 ## Install
 
@@ -177,6 +213,7 @@ Still stuck? [Open an issue](https://github.com/fullmamasha/copywise/issues) wit
 | [Interface patterns](skills/copywise/references/patterns.md) | Buttons, forms, empty states, errors, dialogs, notifications, consent, cancellation |
 | [Conversion writing](skills/copywise/references/conversion.md) | Landing pages, pricing, and checkout without invented claims |
 | [Reading, typography, and localization](skills/copywise/references/reading.md) | Layout, accessibility, plurals, currency formats |
+| [English](skills/copywise/references/english-product-writing.md) | US and UK spelling, capitalization, contractions, dates, and verbs for common actions |
 | [Russian](skills/copywise/references/russian-product-writing.md) and [Ukrainian](skills/copywise/references/ukrainian-product-writing.md) | Address, gender, case in variables, plurals, typography, and a casebook. The Ukrainian guide also lists common Russian calques |
 | [European languages](skills/copywise/references/european-languages.md) | German, French, Spanish, Italian, Portuguese, Polish, Czech, Dutch, and Swedish |
 
@@ -184,7 +221,7 @@ The [research notes](docs/research.md) link each editorial decision to published
 
 ## Tested with evals
 
-The [evals](evals/README.md) folder holds 19 cases with checkable statements, from a payment timeout to Ukrainian calques and French spacing. With Claude Code 2.1.269 or later, run them from the repository root:
+The [evals](evals/README.md) folder holds 22 cases with checkable statements, from a payment timeout to Ukrainian calques and French spacing. With Claude Code 2.1.269 or later, run them from the repository root:
 
 ```sh
 claude plugin eval . --scaffold --allow-tools Write,Edit --runs 1

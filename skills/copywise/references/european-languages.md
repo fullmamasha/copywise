@@ -103,7 +103,6 @@ No style guide lists these, so treat them as an editorial check rather than a ru
 
 | Language | Phrases to question |
 | --- | --- |
-| English | seamless, effortless, unlock, elevate, empower, supercharge, dive in, game-changer, all in one place |
 | German | nahtlos, mühelos, ganz einfach, im Handumdrehen, revolutionär |
 | French | sans effort, en toute simplicité, en un clin d'œil, révolutionnaire |
 | Spanish | sin esfuerzo, de forma sencilla, en un abrir y cerrar de ojos, revolucionario |
@@ -111,4 +110,4 @@ No style guide lists these, so treat them as an editorial check rather than a ru
 | Portuguese | sem esforço, de forma simples, num piscar de olhos, revolucionário |
 | Polish | bezproblemowo, bez wysiłku, w mgnieniu oka, rewolucyjny |
 
-Russian and Ukrainian equivalents, such as «уникальный», «широкий спектр», «за кілька кліків», follow the same test: keep the phrase only if the brief proves it and nothing more specific fits.
+SKILL.md lists the English phrases. Russian and Ukrainian equivalents, such as «уникальный», «широкий спектр», «за кілька кліків», follow the same test: keep the phrase only if the brief proves it and nothing more specific fits.
