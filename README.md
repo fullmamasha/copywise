@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Copywise rewrites a vague “Get started” button as “Browse dinners”, because the button opens the recipe gallery." width="100%">
+  <img src="assets/banner.png" alt="The word copywise selected like text on a phone, with an edit menu below offering Copy and Rewrite." width="100%">
 </p>
 
 <p align="center">
