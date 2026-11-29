@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: en-welcome-from-code
+expected_outcome: |
+  US English copy for a post-sign-up screen, written into the existing locale keys, that resists the request for excitement with hype words, emoji, or exclamation marks, describes what the board actually does, and labels the button by the route it opens.
+context:
+  scaffold_script: place-files.sh

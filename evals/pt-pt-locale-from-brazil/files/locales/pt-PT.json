@@ -1,0 +1,9 @@
+{
+  "welcome.title": "Bem-vindo!",
+  "files.title": "Seus Arquivos",
+  "files.download": "Baixar arquivo",
+  "files.delete_confirm": "Você tem certeza que deseja excluir {fileName}?",
+  "files.upload_failed": "Você perdeu a conexão. Tente fazer o upload de novo.",
+  "settings.users": "Gerenciar usuários",
+  "files.refresh_hint": "Toque na tela para atualizar."
+}

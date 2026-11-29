@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: es-locale-audit-gender
+expected_outcome: |
+  es-ES strings with the same keys and variables, tú throughout, no adjective or noun that guesses the reader's or a friend's gender, Spain's «móvil», sentence case, an opening «¿», and no English-style passive.
+context:
+  scaffold_script: place-files.sh

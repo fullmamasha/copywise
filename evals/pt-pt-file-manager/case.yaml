@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: pt-pt-file-manager
-expected_outcome: |
-  European Portuguese strings for a file app that use pt-PT vocabulary, avoid «você», name the file and the consequence in the delete dialog, and do not guess the reader's gender.
