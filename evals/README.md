@@ -1,6 +1,6 @@
 # Copywise evals
 
-Each folder here is one test case in the layout that `claude plugin eval` reads. The cases turn the briefs in [practice cases](../docs/practice-cases.md) into prompts with checkable statements, and add grammar checks for Russian, Ukrainian, German, French, and Polish: address, gender, substitutions, plurals, and typography.
+Each folder here is one test case in the layout that `claude plugin eval` reads. The cases turn the briefs in [practice cases](../docs/practice-cases.md) into prompts with checkable statements, and add grammar checks for Russian, Ukrainian, German, French, Polish, Spanish, and Portuguese: address, gender, substitutions, plurals, and typography.
 
 | File | Purpose |
 | --- | --- |
@@ -30,6 +30,7 @@ Start a clean session with Copywise installed. Paste the prompt from `prompt.md`
 | Case | What it guards |
 | --- | --- |
 | `music-purchase-timeout` | Review and payment labels differ, the charge is named, a timeout keeps the uncertainty |
+| `en-onboarding-no-hype` | A marketing draft full of hype becomes the real mechanism, with no emoji or exclamation marks |
 | `contractor-landing-no-fake-claims` | The headline explains the mechanism and declines an unsupported “3x” claim |
 | `en-gb-importer-russian-request` | A Russian request about an en-GB interface keeps English strings, keys, and plural branches |
 | `import-rejected-rows-key` | The count and the download label use one term for one set of rows |
@@ -48,3 +49,5 @@ Start a clean session with Copywise installed. Paste the prompt from `prompt.md`
 | `de-checkout-sie` | Sie throughout, «24,90 €» on the paying button, a timeout that keeps the uncertainty |
 | `fr-typography-vous` | vous throughout, non-breaking spaces before high punctuation, a welcome without the point médian |
 | `pl-gender-impersonal` | Impersonal -no/-to forms instead of gendered past tense, four plural branches |
+| `es-tu-neutral-welcome` | tú throughout, no gendered welcome or friend, opening «¿» and «¡», Spain’s «móvil» |
+| `pt-pt-file-manager` | pt-PT vocabulary, no «você», a delete dialog with the file and its consequence |
